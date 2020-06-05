@@ -1,2 +1,2 @@
 A video explaining how custom preferences can be created is available on YouTube here:
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/kfKj9OmW0qA/0.jpg)](https://www.youtube.com/watch?v=kfKj9OmW0qA)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9xuXou0U5xE/0.jpg)](https://www.youtube.com/watch?v=9xuXou0U5xE)
